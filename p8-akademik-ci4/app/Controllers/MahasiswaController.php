@@ -24,16 +24,14 @@ class MahasiswaController extends BaseController
     public function store()
     {
         $model = new MahasiswaModel();
-
         $data = [
-            'nim'  => $this->request->getPost('nim'),
-            'nama' => $this->request->getPost('nama'),
+            'nim'   => $this->request->getPost('nim'),
+            'nama'  => $this->request->getPost('nama'),
             'prodi' => $this->request->getPost('prodi'),
-            'ipk'  => $this->request->getPost('ipk'),
+            'angkatan' => $this->request->getPost('angkatan'),
+            'ipk'   => $this->request->getPost('ipk'),
         ];
-
         $model->insert($data);
-
         return redirect()->to('/mahasiswa');
     }
 }
