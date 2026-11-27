@@ -1,69 +1,80 @@
-# CodeIgniter 4 Application Starter
+<div align="center">
 
-## What is CodeIgniter?
+<h1 align="center" style="font-size: 18px; margin-bottom: 5px; border: none;">
+LAPORAN PRAKTIKUM <br>
+PEMROGRAMAN BERBASIS WEB
+</h1>
 
-CodeIgniter is a PHP full-stack web framework that is light, fast, flexible and secure.
-More information can be found at the [official site](https://codeigniter.com).
+<p align="center">
+<i>Laporan ini disusun guna memenuhi penilaian dalam mata kuliah Prak. Pemrograman Berbasis Web</i>
+</p>
 
-This repository holds a composer-installable app starter.
-It has been built from the
-[development repository](https://github.com/codeigniter4/CodeIgniter4).
+<br>
 
-More information about the plans for version 4 can be found in [CodeIgniter 4](https://forum.codeigniter.com/forumdisplay.php?fid=28) on the forums.
+<p align="center">
+<img src="screenshot-p8/Logo_Universitas_Pancasila.png" width="300">
+</p>
 
-You can read the [user guide](https://codeigniter.com/user_guide/)
-corresponding to the latest version of the framework.
+<br><br>
 
-## Installation & updates
+<p align="center">
+<b>Disusun Oleh:</b><br><br>
+<b>Firyal Nibras Hariyadi</b><br>
+4524210108
+</p>
 
-`composer create-project codeigniter4/appstarter` then `composer update` whenever
-there is a new release of the framework.
+<br>
 
-When updating, check the release notes to see if there are any changes you might need to apply
-to your `app` folder. The affected files can be copied or merged from
-`vendor/codeigniter4/framework/app`.
+<p align="center">
+<b>Dosen:</b><br><br>
+Ari Wibowo, S.Kom., M.Kom., C. Pro
+</p>
 
-## Setup
+<br><br><br>
 
-Copy `env` to `.env` and tailor for your app, specifically the baseURL
-and any database settings.
+<h3 align="center" style="font-size: 16px; border: none;">
+S1-TEKNIK INFORMATIKA <br>
+FAKULTAS TEKNIK UNIVERSITAS PANCASILA <br>
+<b>2026/2027</b>
+</h3>
 
-## Important Change with index.php
+</div>
 
-`index.php` is no longer in the root of the project! It has been moved inside the *public* folder,
-for better security and separation of components.
+---
 
-This means that you should configure your web server to "point" to your project's *public* folder, and
-not to the project root. A better practice would be to configure a virtual host to point there. A poor practice would be to point your web server to the project root and expect to enter *public/...*, as the rest of your logic and the
-framework are exposed.
+<h1> Tugas Praktikum 8 </h1>
 
-**Please** read the user guide for a better explanation of how CI4 works!
+### Daftar Data Mahasiswa
 
-## Repository Management
+![Daftar Data Mahasiswa](screenshot-p8/daftardata.png)
 
-We use GitHub issues, in our main repository, to track **BUGS** and to track approved **DEVELOPMENT** work packages.
-We use our [forum](http://forum.codeigniter.com) to provide SUPPORT and to discuss
-FEATURE REQUESTS.
+Halaman ini merupakan halaman Daftar Data Mahasiswa yang menampilkan data mahasiswa dalam bentuk tabel. Data yang ditampilkan meliputi NIM, Nama, Prodi, dan IPK. Terdapat juga menu Tambah Mahasiswa untuk menambahkan data mahasiswa baru, menu Edit untuk mengedit data mahasiswa, dan menu Hapus untuk menghapus data mahasiswa.
 
-This repository is a "distribution" one, built by our release preparation script.
-Problems with it can be raised on our forum, or as issues in the main repository.
+### Tambah Data Mahasiswa
 
-## Server Requirements
+![Tambah Data Mahasiswa](screenshot-p8/tambah1.png)
 
-PHP version 8.2 or higher is required, with the following extensions installed:
+![Tambah Data Mahasiswa](screenshot-p8/tambah2.png)
 
-- [intl](http://php.net/manual/en/intl.requirements.php)
-- [mbstring](http://php.net/manual/en/mbstring.installation.php)
+Fitur ini digunakan untuk menambahkan data mahasiswa baru dengan mengisi NIM, Nama, Email, Prodi, Angkatan, dan IPK. Kemudian jika semua field sudah terisi, klik Simpan. Disini saya mencoba menambahkan data baru yaitu mahasiswa bernama Firyal, dan data baru tersebut tersimpan pada halaman utama Data Mahasiswa.
 
-> [!WARNING]
-> - The end of life date for PHP 7.4 was November 28, 2022.
-> - The end of life date for PHP 8.0 was November 26, 2023.
-> - The end of life date for PHP 8.1 was December 31, 2025.
-> - If you are still using below PHP 8.2, you should upgrade immediately.
-> - The end of life date for PHP 8.2 will be December 31, 2026.
+### Edit Data Mahasiswa
 
-Additionally, make sure that the following extensions are enabled in your PHP:
+![Tambah Data Mahasiswa](screenshot-p8/edit1.png)
 
-- json (enabled by default - don't turn it off)
-- [mysqlnd](http://php.net/manual/en/mysqlnd.install.php) if you plan to use MySQL
-- [libcurl](http://php.net/manual/en/curl.requirements.php) if you plan to use the HTTP\CURLRequest library
+![Tambah Data Mahasiswa](screenshot-p8/edit2.png)
+
+Fitur ini digunakan untuk mengedit data mahasiswa. Pada screenshot diatas saya mencoba mengedit NIM mahasiswa yang sebelumnya '2026001' menjadi '0023'.
+
+### Hapus Data Mahasiswa
+
+![Tambah Data Mahasiswa](screenshot-p8/hapus.png)
+
+
+Fitur ini digunakan untuk menghapus data mahasiswa dari database. Pengguna cukup menekan tombol Hapus pada data mahasiswa yang ingin dihapus, kemudian data tersebut akan terhapus dari daftar mahasiswa. 
+
+### Validasi Input
+
+![Tambah Data Mahasiswa](screenshot-p8/validasiinput.png)
+
+Pengujian validasi dilakukan dengan mencoba memasukkan nilai IPK sebesar 5. Hasilnya, data tidak dapat disimpan karena nilai IPK harus berada dalam rentang 0 sampai 4.

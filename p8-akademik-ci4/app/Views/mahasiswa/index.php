@@ -13,6 +13,7 @@
             <th>Nama</th>
             <th>Prodi</th>
             <th>IPK</th>
+            <th>Aksi</th>
         </tr>
         <?php foreach ($mahasiswa as $mhs): ?>
             <tr>
@@ -20,6 +21,13 @@
                 <td><?= esc($mhs['nama']); ?></td>
                 <td><?= esc($mhs['prodi']); ?></td>
                 <td><?= esc($mhs['ipk']); ?></td>
+                <td>
+                    <a href="/mahasiswa/edit/<?= $mhs['id']; ?>">Edit</a> |
+                    <a href="/mahasiswa/hapus/<?= $mhs['id']; ?>"
+                       onclick="return confirm('Yakin ingin menghapus data ini?')">
+                        Hapus
+                    </a>
+                </td>
             </tr>
         <?php endforeach; ?>
     </table>
